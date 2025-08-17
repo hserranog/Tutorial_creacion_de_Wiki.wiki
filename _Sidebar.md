@@ -4,7 +4,7 @@
 #### Historias de usuario
 * [Listado de historias de usuario](Listado-de-Historias-de-Usuario)
 * [Listado de historias de usuario detalladas](Listado-de-historias-de-usuario-detalladas)
-* [Glosario]()
+* [Glosario](Glosario)
 
 -----------
 #### Diseño
